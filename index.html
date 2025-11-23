@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Image Generator</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-wrapper">
+        <div class="logo">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+        </div>
+        <h1>AI Image Generator</h1>
+      </div>
+      <button class="theme-toggle">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+      <!-- Prompt Section -->
+      <div class="prompt-container">
+        <div class="textarea-wrapper">
+          <textarea id="promptInput" class="prompt-input" placeholder="Describe your imagination here..." required autofocus></textarea>
+          <button type="button" class="prompt-btn">
+            <i class="fa-solid fa-dice"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Options Section -->
+      <div class="select-generate-wrapper"> 
+        <select class="custom-select" id="Count-select" required>
+          <option value="" selected disabled>Image Count</option>
+          <option value="1">1 Image</option>
+          <option value="2">2 Images</option>
+          <option value="3">3 Images</option>
+          <option value="4">4 Images</option>
+        </select>
+
+        <select id="imageFormat" class="custom-select" required>
+          <option value="" selected disabled>Image Format</option>
+          <option value="jpeg">JPEG</option>
+          <option value="png">PNG</option>
+        </select>
+
+        <button type="button" class="generate-btn"> 
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Generate
+        </button>
+      </div>
+
+      <!-- Result -->
+      <div id="result"></div>
+
+      <!-- Gallery -->
+      <div class="gallery-grid">
+        
+        <!-- <div class="img-card">
+        <img src="#" class="result-img"/>
+        <div class="img-overlay">
+          <button class="img-download-btn">
+            <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+      </div>
+      <div class="img-card">
+        <img src="#" class="result-img"/>
+        <div class="img-overlay">
+          <button class="img-download-btn">
+            <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+      </div>
+      <div class="img-card">
+        <img src="#" class="result-img"/>
+        <div class="img-overlay">
+          <button class="img-download-btn">
+            <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+      </div>
+      <div class="img-card">
+        <img src="#" class="result-img"/>
+        <div class="img-overlay">
+          <button class="img-download-btn">
+            <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+      </div> -->
+    </div>
+
+    </div> <!-- End of main-content -->
+
+  </div> <!-- End of container -->
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
